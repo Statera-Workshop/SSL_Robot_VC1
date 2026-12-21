@@ -1,0 +1,17 @@
+{
+ "name": "ssl_vc1",
+ "group": "SSL_A",
+ "stage": "S-infer",
+ "verdict": "pass",
+ "reason": "loads, stable output, probe above random-init",
+ "metric": "linear-probe top-1 (36 classes)",
+ "value": 0.8748,
+ "chance": 0.7177,
+ "first10_loss": null,
+ "last10_loss": null,
+ "gpu_h": 0.044,
+ "gpu": "0",
+ "seed": 777,
+ "date": "2026-12-21 15:37",
+ "notes": "public weights, inference only; embedding 768-d; repeated-input identical True; probe 10000 train / 6699 test crops at 224 px; seed 777"
+}
